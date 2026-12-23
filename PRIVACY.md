@@ -22,6 +22,7 @@ Your screen, sound, typing and clicks travel encrypted between your device and y
 
 - **Local network:** to find and connect to your Mac.
 - **Camera:** to read the pairing QR code. No photos or video are saved.
+- **Microphone:** only while Auto Fine-Tune runs, to hear test chirps from your Mac and your device. Nothing it hears is saved or sent.
 - **Touch ID or Face ID:** to protect a saved Mac password.
 - **Screen Recording and Accessibility on the Mac:** to show your screen and to type and click for you.
 
