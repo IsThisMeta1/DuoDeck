@@ -1,6 +1,6 @@
 # DuoDeck Privacy Policy
 
-Last updated: December 22, 2026
+Last updated: December 23, 2026
 
 This policy covers DuoDeck for iPhone and iPad and DuoMacHost for Mac.
 
@@ -23,6 +23,7 @@ Your screen, sound, typing and clicks travel encrypted between your device and y
 - **Local network:** to find and connect to your Mac.
 - **Camera:** to read the pairing QR code. No photos or video are saved.
 - **Microphone:** only while Auto Fine-Tune runs, to hear test chirps from your Mac and your device. Nothing it hears is saved or sent.
+- **System audio on the Mac:** to play your Mac's sound on both devices in sync.
 - **Touch ID or Face ID:** to protect a saved Mac password.
 - **Screen Recording and Accessibility on the Mac:** to show your screen and to type and click for you.
 
