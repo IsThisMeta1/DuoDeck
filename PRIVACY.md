@@ -1,6 +1,6 @@
 # DuoDeck Privacy Policy
 
-Last updated: December 23, 2026
+Last updated: December 24, 2026
 
 This policy covers DuoDeck for iPhone and iPad and DuoMacHost for Mac.
 
@@ -12,10 +12,13 @@ DuoDeck has no accounts, ads, analytics or tracking, and we run no server that r
 
 Your screen, sound, typing and clicks travel encrypted between your device and your own Mac, over your local network or your own Tailscale network. We never see them.
 
+If you use Control Deck, your Mac also sends your device the names and icons of its apps, which apps are open, the names of your Shortcuts, and its volume and mute settings, so the buttons can show them. Your Mac also tells your device whether Accessibility and Screen Recording are on.
+
 ## What is stored on your devices
 
 - **On your iPhone or iPad:** your Macs' names and addresses, pairing keys and settings. Pairing keys are kept in the Keychain.
 - **Your Mac password, only if you set up Touch ID or Face ID unlock:** it's kept in that device's Keychain behind Touch ID or Face ID, and sent encrypted to your paired Mac when you unlock it.
+- **Control Deck:** your buttons, any text you give them, any photos you choose for them, and your Mac's app and Shortcut names and app icons are kept on your iPhone or iPad.
 - **On your Mac:** the list of paired devices and DuoMacHost's settings.
 
 ## Permissions
@@ -23,6 +26,7 @@ Your screen, sound, typing and clicks travel encrypted between your device and y
 - **Local network:** to find and connect to your Mac.
 - **Camera:** to read the pairing QR code. No photos or video are saved.
 - **Microphone:** only while Auto Fine-Tune runs, to hear test chirps from your Mac and your device. Nothing it hears is saved or sent.
+- **Motion:** if you choose a foil look, the way you tilt your device moves the shine. It's used in the moment and never saved or sent.
 - **System audio on the Mac:** to play your Mac's sound on both devices in sync.
 - **Touch ID or Face ID:** to protect a saved Mac password.
 - **Screen Recording and Accessibility on the Mac:** to show your screen and to type and click for you.
@@ -31,7 +35,7 @@ Your screen, sound, typing and clicks travel encrypted between your device and y
 
 Data stays on your devices until you remove it.
 
-- **iPhone or iPad:** open Settings → Privacy → Forget All Macs in DuoDeck. Do this before deleting the app, because iOS can keep Keychain items after an app is removed.
+- **iPhone or iPad:** open Settings → Privacy → Forget All Macs in DuoDeck. Do this before deleting the app, because iOS can keep Keychain items after an app is removed. Deleting the app removes your Control Deck buttons and photos.
 - **Mac:** use Revoke in DuoMacHost to remove a paired device.
 
 ## Other services
