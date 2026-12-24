@@ -31,6 +31,14 @@ If you use Control Deck, your Mac also sends your device the names and icons of 
 - **Touch ID or Face ID:** to protect a saved Mac password.
 - **Screen Recording and Accessibility on the Mac:** to show your screen and to type and click for you.
 
+## Purchases
+
+Apple handles the 7-day trial and the one-time unlock. We never see your name, Apple Account or payment details. Apple gives us sales reports, which don't identify you. DuoDeck asks the App Store on your device whether you've started the trial or bought the unlock, and the app doesn't send us the answer.
+
+## Mac updates
+
+About once a day, DuoMacHost asks GitHub whether there's a new version, and downloads it if there is. Like any download, GitHub can see your IP address and which version of DuoMacHost is asking. Nothing about you or your Mac is added. If you turn off **Update Automatically** in DuoMacHost's menu, it still checks, but asks before installing anything.
+
 ## Keeping and deleting data
 
 Data stays on your devices until you remove it.
@@ -40,7 +48,7 @@ Data stays on your devices until you remove it.
 
 ## Other services
 
-Tailscale, Apple's Shortcuts and App Store, and GitHub, which hosts this page, are separate services with their own privacy policies. Diagnostic reports stay on your device unless you share one.
+Tailscale, Apple's Shortcuts and App Store, and GitHub, which hosts this page and the Mac app, are separate services with their own privacy policies. Diagnostic reports stay on your device unless you share one.
 
 ## Questions
 
