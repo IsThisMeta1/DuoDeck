@@ -1,6 +1,6 @@
 # DuoDeck Privacy Policy
 
-Last updated: December 24, 2026
+Last updated: December 27, 2026
 
 This policy covers DuoDeck for iPhone and iPad and DuoMacHost for Mac.
 
@@ -11,6 +11,8 @@ DuoDeck has no accounts, ads, analytics or tracking, and we run no server that r
 ## How your data travels
 
 Your screen, sound, typing and clicks travel encrypted between your device and your own Mac, over your local network or your own Tailscale network. We never see them.
+
+So DuoDeck can find your Mac, DuoMacHost announces its name on your local network. While Tailscale is on, it also announces the Mac's Tailscale address, so the setup guide can check it. Only devices allowed on your Tailscale network can use that address.
 
 If you use Control Deck, your Mac also sends your device the names and icons of its apps, which apps are open, the names of your Shortcuts, and its volume and mute settings, so the buttons can show them. Your Mac also tells your device whether Accessibility and Screen Recording are on.
 
